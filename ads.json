@@ -1,0 +1,10 @@
+{
+  "adsEnabled": true,
+  "native": true,
+  "banner": true,
+  "interstitial": true,
+  "appOpen": true,
+  "interstitialMinSeconds": 180,
+  "appOpenMinHours": 4,
+  "appOpenMinSessions": 3
+}
