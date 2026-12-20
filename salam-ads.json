@@ -1,5 +1,5 @@
 {
-  "adsEnabled": true,
-  "banner": true,
-  "interstitial": true
+  "adsEnabled": false,
+  "banner": false,
+  "interstitial": false
 }
