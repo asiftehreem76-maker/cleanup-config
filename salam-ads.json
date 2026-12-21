@@ -3,6 +3,6 @@
   "banner": true,
   "interstitial": true,
   "appOpen": true,
-  "appOpenMinAwayMinutes": 5,
-  "appOpenMaxPerDay": 2
+  "appOpenMinAwayMinutes": 0,
+  "appOpenMaxPerDay": 5
 }
