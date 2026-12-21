@@ -1,8 +1,8 @@
 {
-  "adsEnabled": true,
-  "banner": true,
-  "interstitial": true,
-  "appOpen": true,
+  "adsEnabled": false,
+  "banner": false,
+  "interstitial": false,
+  "appOpen": false,
   "appOpenMinAwayMinutes": 0,
   "appOpenMaxPerDay": 5
 }
