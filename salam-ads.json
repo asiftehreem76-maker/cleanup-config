@@ -2,7 +2,7 @@
   "adsEnabled": false,
   "banner": false,
   "interstitial": false,
-  "appOpen": false,
+  "appOpen": true,
   "appOpenMinAwayMinutes": 0,
   "appOpenMaxPerDay": 5
 }
