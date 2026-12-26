@@ -1,6 +1,6 @@
 {
   "adsEnabled": true,
-  "banner": true,
+  "banner": false,
   "interstitial": true,
   "appOpen": true,
   "appOpenMinAwayMinutes": 5,
